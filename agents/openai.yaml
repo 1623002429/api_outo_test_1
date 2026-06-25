@@ -1,0 +1,3 @@
+display_name: API Auto Test Framework
+short_description: Generate and maintain the user's pytest API automation framework. Supports multi-environment (test/inoai), DAAS topic domain CRUD, index dictionaries (composite/derived/atomic), and InoAI plugin marketplace + MCP + IdP API testing.
+default_prompt: 帮我基于这个接口自动化框架添加模块、生成 YAML 用例、调试接口关联、运行测试并生成 Allure 报告。当前框架支持主题管理、InoAI 接口（插件市场/MCP/IdP）、指标字典（复合/派生/原子）等模块。
